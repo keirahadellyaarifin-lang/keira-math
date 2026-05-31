@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KeiraMath</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">🌸 KeiraMath</div>
+
+    <ul>
+        <li><a href="#materi">Materi</a></li>
+        <li><a href="#simulator">Simulator</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <h1>Fungsi Injektif, Surjektif & Bijektif</h1>
+
+        <p>
+            Belajar Matematika Diskrit dengan cara visual,
+            interaktif, dan menyenangkan.
+        </p>
+
+        <a href="#simulator" class="button">
+            Mulai Simulasi
+        </a>
+
+    </div>
+
+</header>
+
+<section id="materi">
+
+    <h2>📚 Ringkasan Materi</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Injektif</h3>
+            <p>
+                Tidak ada dua anggota domain yang
+                memiliki output sama.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Surjektif</h3>
+            <p>
+                Semua anggota kodomain
+                digunakan.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bijektif</h3>
+            <p>
+                Injektif sekaligus surjektif.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="simulator">
+
+    <h2>🎯 Function Mapping Simulator</h2>
+
+    <div class="simulator-box">
+
+        <input
+        id="domain"
+        placeholder="Domain: 1,2,3">
+
+        <input
+        id="codomain"
+        placeholder="Kodomain: a,b,c">
+
+        <textarea
+        id="mapping"
+        placeholder="1:a&#10;2:b&#10;3:c">
+        </textarea>
+
+        <button onclick="cekFungsi()">
+            Analisis Fungsi
+        </button>
+
+        <div id="hasil"></div>
+
+    </div>
+
+</section>
+
+<section id="playground">
+
+    <h2>📈 Function Playground</h2>
+
+    <div class="play-box">
+
+        <label>a</label>
+        <input
+        type="range"
+        min="-10"
+        max="10"
+        value="2"
+        id="aSlider">
+
+        <span id="aVal">2</span>
+
+        <label>b</label>
+        <input
+        type="range"
+        min="-20"
+        max="20"
+        value="3"
+        id="bSlider">
+
+        <span id="bVal">3</span>
+
+        <h3 id="formula">
+            f(x)=2x+3
+        </h3>
+
+    </div>
+
+</section>
+
+<section id="quiz">
+
+<h2>🏆 Mini Quiz</h2>
+
+<div class="quiz-box">
+
+<p>
+Jika:
+
+1→a
+<br>
+2→a
+<br>
+3→c
+</p>
+
+<button onclick="jawab(false)">
+Injektif
+</button>
+
+<button onclick="jawab(true)">
+Tidak Injektif
+</button>
+
+<div id="quizResult"></div>
+
+</div>
+
+</section>
+
+<footer>
+    Made with 💖 by KeiraMath
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
