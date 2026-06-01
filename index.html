@@ -141,29 +141,35 @@
 
 <section id="quiz">
 
-<h2>🏆 Mini Quiz</h2>
+<h2>🏆 Quiz KeiraMath</h2>
 
-<div class="quiz-box">
+<div class="quiz-container">
 
-<p>
-Jika:
+    <div id="questionNumber">
+        Soal 1 dari 5
+    </div>
 
-1→a
-<br>
-2→a
-<br>
-3→c
-</p>
+    <h3 id="question"></h3>
 
-<button onclick="jawab(false)">
-Injektif
-</button>
+    <div id="answers"></div>
 
-<button onclick="jawab(true)">
-Tidak Injektif
-</button>
+    <div class="quiz-buttons">
 
-<div id="quizResult"></div>
+        <button id="prevBtn">
+            ⬅ Sebelumnya
+        </button>
+
+        <button id="nextBtn">
+            Selanjutnya ➡
+        </button>
+
+    </div>
+
+    <div id="scoreContainer"></div>
+
+    <button id="resetBtn">
+        🔄 Ulangi Quiz
+    </button>
 
 </div>
 
